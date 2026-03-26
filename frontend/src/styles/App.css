@@ -1,0 +1,144 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+  --bg: #FFFFFF;
+  --fg: #000000;
+  --card-bg: #FFFFFF;
+  --border-color: #000000;
+  --shadow-color: #000000;
+  --accent: #000000;
+  
+  --border-width: 4px;
+  --font-mono: 'Space Mono', monospace;
+  
+  --risk-critical: #FF0000;
+  --risk-high: #FF6600;
+  --risk-medium: #FFCC00;
+  --risk-low: #0000FF;
+  --risk-safe: #00CC00;
+}
+
+.app.dark {
+  --bg: #000000;
+  --fg: #FFFFFF;
+  --card-bg: #000000;
+  --border-color: #FFFFFF;
+  --shadow-color: #FFFFFF;
+  --accent: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+input, textarea, button, select {
+  font-family: var(--font-mono);
+  background: var(--card-bg);
+  color: var(--fg);
+  border: var(--border-width) solid var(--border-color);
+  padding: 10px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  box-shadow: 4px 4px 0px var(--shadow-color);
+}
+
+button {
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0px var(--shadow-color);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--shadow-color);
+}
+
+button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px var(--shadow-color);
+}
+
+.input-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.results-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.loading-panel {
+  border: var(--border-width) solid var(--border-color);
+  padding: 40px;
+  text-align: center;
+  background: var(--card-bg);
+  box-shadow: 8px 8px 0px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.loading-panel p {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: var(--border-width) solid var(--border-color);
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error-panel {
+  border: var(--border-width) solid var(--border-color);
+  background: var(--risk-critical);
+  color: #fff;
+  padding: 20px;
+  box-shadow: 8px 8px 0px var(--shadow-color);
+}

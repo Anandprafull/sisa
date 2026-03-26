@@ -1,0 +1,96 @@
+﻿.risk-gauge {
+  background: var(--card-bg);
+  border: var(--border-width) solid var(--border-color);
+  padding: 30px;
+  box-shadow: 8px 8px 0px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.risk-header h2 {
+  font-size: 2rem;
+  margin: 0;
+  text-transform: uppercase;
+  border-bottom: var(--border-width) dashed var(--border-color);
+  padding-bottom: 10px;
+}
+
+.risk-display {
+  display: flex;
+  flex-wrap: wrap;
+  border: var(--border-width) solid var(--border-color);
+  background: var(--bg);
+}
+
+.risk-score-box {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  border-right: var(--border-width) solid var(--border-color);
+}
+
+.risk-score-value {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.risk-score-label {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.risk-level-box {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 2px 2px 0px #000;
+  min-width: 250px;
+}
+
+/* Hard Colors based on level */
+.risk-display.critical .risk-level-box { background: var(--risk-critical); }
+.risk-display.high .risk-level-box { background: var(--risk-high); }
+.risk-display.medium .risk-level-box { background: var(--risk-medium); color: #000; text-shadow: none; }
+.risk-display.low .risk-level-box { background: var(--risk-low); }
+.risk-display.safe .risk-level-box { background: var(--risk-safe); color: #000; text-shadow: none; }
+
+.risk-info {
+  background: var(--bg);
+  border: var(--border-width) solid var(--border-color);
+  padding: 20px;
+}
+
+.action {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  display: block;
+}
+
+.detail {
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .risk-display {
+    flex-direction: column;
+  }
+  .risk-score-box {
+    border-right: none;
+    border-bottom: var(--border-width) solid var(--border-color);
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "build": {
+    "env": {
+      "SKIP_ENV_VALIDATION": "true"
+    }
+  },
+  "env": [
+    {
+      "key": "GEMINI_API_KEY",
+      "value": "@GEMINI_API_KEY"
+    },
+    {
+      "key": "ANTHROPIC_API_KEY",
+      "value": "@ANTHROPIC_API_KEY"
+    }
+  ],
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite"
+}

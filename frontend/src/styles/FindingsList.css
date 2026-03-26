@@ -1,0 +1,86 @@
+﻿.findings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.no-findings {
+  padding: 20px;
+  background: var(--risk-safe);
+  color: #000;
+  font-weight: 700;
+  border: var(--border-width) solid var(--border-color);
+  text-transform: uppercase;
+}
+
+.finding-item {
+  border: var(--border-width) solid var(--border-color);
+  padding: 20px;
+  background: var(--bg);
+  box-shadow: 4px 4px 0px var(--shadow-color);
+}
+
+.finding-item.severity-critical { border-left: 10px solid var(--risk-critical); }
+.finding-item.severity-high { border-left: 10px solid var(--risk-high); }
+.finding-item.severity-medium { border-left: 10px solid var(--risk-medium); }
+.finding-item.severity-low { border-left: 10px solid var(--risk-low); }
+
+.finding-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 2px dashed var(--border-color);
+  padding-bottom: 10px;
+}
+
+.finding-label {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.severity-badge {
+  padding: 5px 10px;
+  font-weight: 700;
+  background: var(--fg);
+  color: var(--bg);
+  text-transform: uppercase;
+}
+
+.severity-badge.critical { background: var(--risk-critical); color: #fff; }
+.severity-badge.high { background: var(--risk-high); color: #fff; }
+.severity-badge.medium { background: var(--risk-medium); color: #000; }
+.severity-badge.low { background: var(--risk-low); color: #fff; }
+
+.finding-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.detail-item {
+  background: var(--card-bg);
+  padding: 5px 10px;
+  border: 2px solid var(--border-color);
+}
+
+.detail-value code {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 2px 5px;
+  word-break: break-all;
+}
+
+.context {
+  margin-top: 10px;
+  padding: 10px;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
